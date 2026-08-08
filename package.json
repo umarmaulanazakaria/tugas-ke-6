@@ -1,0 +1,14 @@
+{
+  "name": "portfolio-umar-maulana-zakaria",
+  "version": "1.0.0",
+  "description": "Personal Website & Portfolio — Umar Maulana Zakaria",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "watch": "tsc -p tsconfig.json --watch",
+    "serve": "npx serve ."
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  },
+  "license": "MIT"
+}
